@@ -177,3 +177,4 @@ Instead of processing uploads synchronously, uploads publish jobs to SQS and ret
 - Password reset and account self-service
 - Photo tagging and metadata editing
 - Public album sharing
+  /-/-/-/-/-/-/
